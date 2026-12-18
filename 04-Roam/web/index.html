@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><meta name="theme-color" content="#0c202b">
+<link rel="icon" href="./roam.png" type="image/png"><title>湘行 · 中南大学六校区</title>
+<style>*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;background:#0c202b;color:white;font-family:"Microsoft YaHei UI",sans-serif}#game{position:absolute;inset:0;width:100%;height:100%;display:block;outline:none}#init{position:absolute;left:8vw;top:65vh;font-size:14px;color:#a4c9c5;letter-spacing:1.5px;max-width:80vw}#init strong{display:block;font-size:48px;letter-spacing:12px;margin-bottom:14px;color:white}</style>
+<link rel="stylesheet" href="ui.css">
+<link rel="license" href="NOTICE.txt">
+</head><body><canvas id="game" tabindex="0"></canvas><div id="init"><strong>湘行</strong>中南大学 　/　 正在准备六校区漫游</div>
+<script>function showError(message){let el=document.getElementById('init');el.style.cssText="display:block;z-index:10000;background:#152931;padding:20px";el.textContent='启动提示　'+message}
+window.addEventListener('error',e=>{if(e.message)showError(e.message)});window.addEventListener('unhandledrejection',e=>showError(e.reason.message||e.reason))</script>
+<script defer src="./roam.js" onerror="showError('请先将整个文件夹解压，确认 roam.js 与 data 目录完整。')"></script></body></html>

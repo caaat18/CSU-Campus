@@ -1,0 +1,34 @@
+湘行  /  ROAM   ·   中南大学六校区游戏
+个人创作。非学校官方软件。建筑与地形结合校园公开资料、用户参考照片和本地六校区 Blender 工程重建。游戏内室内布置、活动入口、人物、对话、灯光、天气和音效均为创作。几何经过合并、量化与简化。
+
+地图数据 © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+派生地理数据库按 Open Database License 1.0 提供。
+https://opendatacommons.org/licenses/odbl/1-0/
+geodata 内含按校区整理的地图数据。建筑游戏模型和室内活动由本项目另行构建。
+Elevation derived from Mapzen Terrain Tiles, https://registry.opendata.aws/terrain-tiles/
+SRTM data courtesy of the U.S. Geological Survey.
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+原场景部分表面来自 Poly Haven (CC0) · Aerial Grass Rock, Grass Path 2, Asphalt 02, Concrete Wall 004. https://polyhaven.com/
+下列许可适用于运行时所用的 Three.js。
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
